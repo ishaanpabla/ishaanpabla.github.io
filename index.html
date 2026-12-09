@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ishaan Pabla | Portfolio</title>
+  <style>
+    :root {
+      --ink: #17212b;
+      --muted: #52606d;
+      --line: #d9e2ec;
+      --soft: #f5f7fa;
+      --accent: #1f5f8b;
+      --accent-soft: #eaf3f8;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: var(--accent); }
+    a:hover { color: #123f5d; }
+
+    .page {
+      width: min(100% - 32px, 980px);
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 64px 0 44px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { margin: 0 0 14px; font-size: clamp(2.2rem, 6vw, 4.5rem); letter-spacing: -0.04em; }
+    h2 { margin: 0 0 26px; font-size: clamp(1.7rem, 4vw, 2.6rem); letter-spacing: -0.02em; }
+    h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    p { margin: 0 0 18px; }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .intro {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1.12rem;
+    }
+
+    .links { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 22px; }
+    .links a { font-weight: 700; }
+
+    section {
+      padding: 54px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-heading { margin-bottom: 28px; }
+    .section-heading p { max-width: 760px; color: var(--muted); }
+
+    .card {
+      margin: 20px 0;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+    }
+
+    .card.soft { background: var(--soft); }
+    .card.accent { background: var(--accent-soft); border-color: #c6dce8; }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .label {
+      margin-bottom: 5px;
+      color: var(--accent);
+      font-size: .77rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    ul { margin: 8px 0 18px 22px; padding: 0; }
+    li { margin: 5px 0; }
+
+    .video {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #101820;
+    }
+
+    .video iframe { width: 100%; height: 100%; border: 0; }
+
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    figure { margin: 0; }
+    figure img {
+      display: block;
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--soft);
+    }
+    figcaption { padding-top: 7px; color: var(--muted); font-size: .86rem; }
+
+    .wide-image img { height: auto; max-height: 560px; object-fit: contain; }
+
+    .pill {
+      display: inline-block;
+      margin: 4px 5px 4px 0;
+      padding: 5px 10px;
+      border: 1px solid #c6dce8;
+      border-radius: 999px;
+      color: #184b6b;
+      background: var(--accent-soft);
+      font-size: .9rem;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin: 4px 14px 4px 0;
+      font-weight: 700;
+    }
+
+    footer { padding: 38px 0 56px; color: var(--muted); font-size: .92rem; }
+
+    @media (max-width: 720px) {
+      .page { width: min(100% - 24px, 980px); }
+      header { padding: 42px 0 34px; }
+      section { padding: 40px 0; }
+      .two-column, .evidence-grid { grid-template-columns: 1fr; }
+      .card { padding: 19px; }
+      figure img { height: auto; max-height: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="eyebrow">Portfolio</p>
+      <h1>Ishaan Pabla</h1>
+      <p class="intro">I am an MIS student interested in AI implementation, business systems analysis, product development, and technology consulting.</p>
+      <p class="intro">I am looking for an entry-level role involving AI implementation, rapid prototyping, user research, process improvement, and business technology solutions.</p>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/ishaan-pabla-7897b4264/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="fantasy-football">
+        <div class="section-heading">
+          <p class="eyebrow">Project 2</p>
+          <h2>Fantasy Football Decision Maker</h2>
+          <p>Fantasy football managers often struggle to decide who to start or whether to accept a trade because injuries, matchups, weather, scoring formats, and projections change every week.</p>
+          <p>I built an AI-powered fantasy football decision tool that analyzes player and game information and explains start/sit and trade recommendations in plain language.</p>
+        </div>
+
+        <div class="card accent">
+          <h3>Who it is for</h3>
+          <p>Fantasy football managers, including beginners who may not understand advanced football statistics.</p>
+        </div>
+
+        <div class="two-column">
+          <div class="card">
+            <h3>My contribution</h3>
+            <p>I worked independently to define the problem, build the prototype with Replit, connect the AI functionality, design the user flow, add player selection, test the app, and improve the interface based on feedback.</p>
+          </div>
+          <div class="card">
+            <h3>Tools and skills</h3>
+            <p>
+              <span class="pill">Replit</span><span class="pill">AI integration</span><span class="pill">Prompt design</span><span class="pill">Rapid prototyping</span><span class="pill">API integration</span><span class="pill">Usability testing</span><span class="pill">Adversarial testing</span><span class="pill">Data privacy review</span><span class="pill">Product demonstration</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="card soft">
+          <h3>Biggest challenge</h3>
+          <p>The app sometimes failed when manually typed player names could not be reliably identified. I improved this by adding searchable player dropdowns with the player’s name, team, and position.</p>
+        </div>
+
+        <div class="card">
+          <h3>What I changed after testing</h3>
+          <ul>
+            <li>Simplified the long AI response into categories.</li>
+            <li>Added beginner-friendly explanations.</li>
+            <li>Added projected points to the Upcoming Games section.</li>
+            <li>Added clearer injury, matchup, weather, and risk information.</li>
+            <li>Added a more specific fallback response when information is missing.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Links</h3>
+          <a class="project-link" href="https://fantasyfootballdecisionmaker.replit.app" target="_blank" rel="noopener">Live app</a>
+          <a class="project-link" href="https://youtu.be/0qOrnIn46CI" target="_blank" rel="noopener">Walkthrough video</a>
+        </div>
+
+        <div class="card">
+          <h3>App screenshot</h3>
+          <figure class="wide-image">
+            <img src="appscreenshot.png" alt="Fantasy Football Decision Maker app screenshot">
+            <figcaption>App screenshot.</figcaption>
+          </figure>
+        </div>
+
+        <div class="card">
+          <h3>Walkthrough video</h3>
+          <div class="video">
+            <iframe src="https://www.youtube.com/embed/0qOrnIn46CI" title="Fantasy Football Decision Maker walkthrough video" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Usability testing: first change</h3>
+          <div class="evidence-grid">
+            <figure><img src="before1.1.png" alt="Before usability screenshot 1"><figcaption>Before 1.1</figcaption></figure>
+            <figure><img src="before1.2.png" alt="Before usability screenshot 2"><figcaption>Before 1.2</figcaption></figure>
+            <figure><img src="before1.3.png" alt="Before usability screenshot 3"><figcaption>Before 1.3</figcaption></figure>
+            <figure><img src="before1.4.png" alt="Before usability screenshot 4"><figcaption>Before 1.4</figcaption></figure>
+            <figure><img src="before1.5.png" alt="Before usability screenshot 5"><figcaption>Before 1.5</figcaption></figure>
+            <figure><img src="before1.6.png" alt="Before usability screenshot 6"><figcaption>Before 1.6</figcaption></figure>
+            <figure><img src="before1.7.png" alt="Before usability screenshot 7"><figcaption>Before 1.7</figcaption></figure>
+            <figure><img src="after1.1.png" alt="After usability screenshot 1"><figcaption>After 1.1</figcaption></figure>
+            <figure><img src="after1.2.png" alt="After usability screenshot 2"><figcaption>After 1.2</figcaption></figure>
+            <figure><img src="after1.3.png" alt="After usability screenshot 3"><figcaption>After 1.3</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Usability testing: second change</h3>
+          <div class="evidence-grid">
+            <figure><img src="before2.png" alt="Before usability screenshot for second change"><figcaption>Before 2</figcaption></figure>
+            <figure><img src="after2.png" alt="After usability screenshot for second change"><figcaption>After 2</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Adversarial testing and fix</h3>
+          <div class="two-column">
+            <figure><img src="usabilityissue1.png" alt="Original usability issue screenshot"><figcaption>Before usability screenshot.</figcaption></figure>
+            <figure><img src="usabilityfix.png" alt="Usability fix screenshot"><figcaption>After usability screenshot.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="permit-navigator">
+        <div class="section-heading">
+          <p class="eyebrow">Project 1</p>
+          <h2>City of San José Permit Navigator</h2>
+        </div>
+
+        <div class="card">
+          <h3>Client</h3>
+          <p>City of San José</p>
+          <h3>Problem</h3>
+          <p>Residents and business owners may have difficulty understanding which permits, requirements, and next steps apply to their project.</p>
+          <h3>What the team built</h3>
+          <p>Our team created a permit-navigation prototype to help people find relevant permit information and understand the process more clearly.</p>
+        </div>
+
+        <div class="two-column">
+          <div class="card soft">
+            <h3>Team and my contribution</h3>
+            <p>Team size: 4</p>
+            <p>My contribution: I helped build and demonstrate the prototype, organize the project workflow, and communicate how the proposed solution could support the City of San José.</p>
+          </div>
+          <div class="card accent">
+            <h3>Result</h3>
+            <p>A working prototype that turns a user's address, business type, planned changes, and preferred language into a plain-language Permit Action Plan listing the required documents, departments, sources, and next steps, with a records page for saved applications and every AI-generated plan reviewed by authorized City staff before approval.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Skill demonstrated</h3>
+          <p>Stakeholder research, as-is/to-be workflow analysis, business process mapping, AI prototyping (Replit), feasibility analysis, AI governance, risk assessment, and red-team testing.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Ishaan Pabla</p>
+    </footer>
+  </div>
+</body>
+</html>
